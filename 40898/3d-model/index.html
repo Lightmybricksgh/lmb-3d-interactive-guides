@@ -21,7 +21,6 @@
         </div>
         <button id="parts" class="tool" hidden>LMB parts</button>
         <button id="reset" class="tool icon" aria-label="Reset the view" title="Reset the view">⟲</button>
-        <button id="full" class="tool icon" aria-label="Full screen" title="Full screen" hidden>⛶</button>
       </div>
       <div id="hint" hidden>Tap a light or LMB part to learn about it</div>
       <div id="list" hidden></div>
@@ -32,6 +31,7 @@
           <div id="card-code"></div>
           <div id="card-name"></div>
           <p id="card-desc"></p>
+          <button id="card-jump" hidden>See where it goes in ›</button>
         </div>
       </div>
       <div id="progress">
@@ -39,7 +39,7 @@
         <div class="track">
           <input id="slider" type="range" min="0" step="0.001" value="0" aria-label="Build progress" />
         </div>
-        <span id="step"></span>
+        <button id="speed" aria-label="Play speed" title="Play speed: normal, or twice as fast">1×</button>
       </div>
     </div>
     <div id="error" hidden></div>
