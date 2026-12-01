@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>3D model</title>
+    <script type="module" crossorigin src="./showcase.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index.css">
+  </head>
+  <body>
+    <canvas id="view" hidden></canvas>
+    <img id="cover" alt="" hidden />
+    <button id="start" hidden><span class="start-icon" aria-hidden="true"></span><span>Explore in 3D</span></button>
+    <div id="loading" hidden><div class="spinner"></div><span id="loading-text">Loading the model…</span></div>
+    <div id="ui" hidden>
+      <div id="tools">
+        <button id="lights" class="tool" aria-pressed="true"><span class="bulb" aria-hidden="true"></span><span id="lights-text">Lights on</span></button>
+        <div id="style" class="seg" role="group" aria-label="Look">
+          <button data-style="render">Rendered</button>
+          <button data-style="instructions">Instructions</button>
+        </div>
+        <button id="parts" class="tool" hidden>LMB parts</button>
+        <button id="reset" class="tool icon" aria-label="Reset the view" title="Reset the view">⟲</button>
+        <button id="full" class="tool icon" aria-label="Full screen" title="Full screen" hidden>⛶</button>
+      </div>
+      <div id="hint" hidden>Tap a light or LMB part to learn about it</div>
+      <div id="list" hidden></div>
+      <div id="card" hidden>
+        <button id="card-close" aria-label="Close">×</button>
+        <img id="card-icon" alt="" />
+        <div class="card-text">
+          <div id="card-code"></div>
+          <div id="card-name"></div>
+          <p id="card-desc"></p>
+        </div>
+      </div>
+      <div id="progress">
+        <button id="play" aria-label="Play the build"></button>
+        <div class="track">
+          <input id="slider" type="range" min="0" step="0.001" value="0" aria-label="Build progress" />
+        </div>
+        <span id="step"></span>
+      </div>
+    </div>
+    <div id="error" hidden></div>
+  </body>
+</html>
